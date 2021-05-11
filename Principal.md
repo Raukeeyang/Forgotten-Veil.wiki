@@ -1,4 +1,4 @@
-Welcome to the Forgotten-Veil wiki!
+Bienvenido a la wiki de Forgotten Veil!
 
 # Introducción
 ###### **Zyon** se encuentra en un mundo virtual donde nada es real, todo es una realidad digitalizada donde cada quien es quien quiere ser, no hacen falta nombres ni aspectos, simplemente avatares y apodos. De repente, un día despiertas escuchando una voz que te va dando indicaciones, sigues a la voz y te guía hasta un lugar donde encuentras un arma legendaria.
