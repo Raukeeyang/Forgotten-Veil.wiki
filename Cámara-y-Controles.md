@@ -23,7 +23,10 @@ Cambio Rapido Gema-E/Rueda Ratón
 Menú Gemas-R  
 Dash/Roll-Ctrl  
 Bloqueo-F  
+
+
+### Controles de Menú
+Menú-Esc  
 Minimapa-M  
-Menú-Esc
 
  
