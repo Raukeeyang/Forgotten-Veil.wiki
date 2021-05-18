@@ -13,10 +13,10 @@
 ### Adjetivos:
 * Futurista
 * Medieval
-* 
+* Fantasía
 
 ### Target:
-* +12(PEGI)
+* +12 (PEGI)
 
 ### Plataforma:
 *PC
