@@ -2,7 +2,7 @@
 
 ### Tipo de Juego:
 * RPG
-* Mundo Abierto
+* Mundo Abierto  
 
 ### Vista:
 * 3D
