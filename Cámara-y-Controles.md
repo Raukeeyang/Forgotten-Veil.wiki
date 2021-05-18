@@ -3,7 +3,9 @@ Vista en tercera persona a una altura ligeramente por encima de la cabeza.
 
 Referencias:
 
-**God of War**  ![](https://www.google.com/search?q=the+witcher+3+gameplay&tbm=isch&ved=2ahUKEwjh27OixdPwAhUPRhoKHV1SAQsQ2-cCegQIABAA&oq=the+witcher+3+gameplay&gs_lcp=CgNpbWcQAzIECAAQEzIECAAQEzIICAAQBxAeEBMyCAgAEAcQHhATMggIABAHEB4QEzIICAAQBxAeEBMyCAgAEAcQHhATOgYIABAHEB46CAgAEAcQBRAeOggIABAIEAcQHjoICAAQCBAeEBNQ17YCWM3eAmCt4AJoAXAAeACAAYoBiAH2CZIBBDExLjKYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=kNyjYOHTIo-Mad2khVg&bih=937&biw=2560&rlz=1C1GCEU_esES953ES953&safe=strict#imgrc=EWeKLRfPvsIzRM&imgdii=v3CaMPFN-cAszM)
+**God of War**  
+
+![](https://www.google.com/search?q=the+witcher+3+gameplay&tbm=isch&ved=2ahUKEwjh27OixdPwAhUPRhoKHV1SAQsQ2-cCegQIABAA&oq=the+witcher+3+gameplay&gs_lcp=CgNpbWcQAzIECAAQEzIECAAQEzIICAAQBxAeEBMyCAgAEAcQHhATMggIABAHEB4QEzIICAAQBxAeEBMyCAgAEAcQHhATOgYIABAHEB46CAgAEAcQBRAeOggIABAIEAcQHjoICAAQCBAeEBNQ17YCWM3eAmCt4AJoAXAAeACAAYoBiAH2CZIBBDExLjKYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=kNyjYOHTIo-Mad2khVg&bih=937&biw=2560&rlz=1C1GCEU_esES953ES953&safe=strict#imgrc=EWeKLRfPvsIzRM&imgdii=v3CaMPFN-cAszM)
 
 **The Witcher 3**
 
