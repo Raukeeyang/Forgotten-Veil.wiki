@@ -11,4 +11,7 @@ El primero que veremos es un futurista mundo utópico en el cual nos situamos so
 La arquitectura en ambos mundos será de estilo futurista con edificios con formas redondas y ovaladas colores claros y minimalista, pero en el caso del mundo real, la mayoría de edificios estarán en mal estado, derruidos y sucios.
 
 ### Estética
+La estética del juego es de un estilo muy Cartoon con estilo Cell Shading 
+
 ### Referencias
+Algunas referencias que hemos usado para la estética son Overwatch, Borderlans o Genshin Impact 
