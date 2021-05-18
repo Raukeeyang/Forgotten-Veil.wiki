@@ -1,4 +1,6 @@
 ### Inicio del Juego
+***
+
 * 
 
 ### Mitad del Juego
